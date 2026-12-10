@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        #na{
+            border-radius: 5px;
+            border-color: rgb(122, 19, 36);
+        }
+        #nu{
+            border-radius: 5px;
+            border-color: rgb(122, 19, 36);
+        }
+        #ma{
+            border-radius: 5px;
+            border-color: rgb(122, 19, 36)
+        }
+        input{
+            color: brown;
+            background-color: rgb(7, 7, 7);
+        }
+        input::placeholder{
+            color: white;
+            font-size: x-small;
+            font-family: monospace;
+        }
+
+    </style>
+</head>
+<body background="https://4kwallpapers.com/images/wallpapers/dodge-challenger-3840x2160-10257.jpg" style="background-size: cover;">
+    <h1 style="color: rgb(122, 19, 36);">Simple Form Validation</h1>
+    <form onsubmit="return submitForm()">
+        <label for="na" style="color: rgb(122, 19, 36);">Name:</label>
+        <br>
+        <input type="text" id="na" placeholder="Enter your name">
+        <br>
+        <span id="a1" style="color: red;"></span>
+        <br>
+        <label for="nu" style="color: rgb(122, 19, 36)">Number:</label>
+        <br>
+        <input type="number" id="nu" placeholder="Enter the number">
+        <br>
+        <span id="a2" style="color: red;"></span>
+        <br>
+        <label for="ma" style="color: rgb(122, 19, 36);">Email:</label>
+        <br>
+        <input type="email" id="ma" placeholder="Enter the email">
+        <br>
+        <span id="a3" style="color: red;"></span>
+        <br><br>
+        <input type="submit" style="color: rgb(122, 19, 36);">
+    </form>
+</body>
+<script>
+        function submitForm(){
+            let Name = document.getElementById('na').value;
+            let Number = document.getElementById('nu').value;
+            let Email = document.getElementById('ma').value; 
+
+            if(Name==""){
+                document.getElementById('a1').innerHTML="Enter your name";
+                return false;
+            }
+            else{
+                document.getElementById('a1').innerHTML="";
+            }
+            if(Number==""){
+                document.getElementById('a2').innerHTML="Enter you number";
+                return false;
+            }
+            else if(Number=isNaN){
+                document.getElementById('a2').innerHTML="";
+            }
+            else{
+                document.getElementById('a2').innerHTML="";
+            }
+            if(Email==""){
+                document.getElementById('a3').innerHTML="Enter your email";
+                return false;
+            }
+            else{
+                document.getElementById('a3').innerHTML="";
+            }
+            alert("Form Submitted")
+            return true;
+        }
+    </script>
+</html>
